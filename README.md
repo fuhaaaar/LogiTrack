@@ -1,5 +1,16 @@
 # LogiTrack — Last Mile Delivery Efficiency Index
 
+## Dashboard Preview
+
+### Overview
+![Overview](screenshots/overview.png)
+
+### Zone Deep Dive
+![Zone Deep Dive](screenshots/zone_deep_dive.png)
+
+### Cost Intelligence
+![Cost Intelligence](screenshots/cost_intelligence.png)
+
 ## Problem Statement
 Most logistics companies know orders are late. LogiTrack identifies *why* 
 certain zones are structurally harder to serve and quantifies the cost impact.
